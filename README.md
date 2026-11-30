@@ -1,4 +1,14 @@
+<div align="center">
+
 # OpenRouter Free Model Monitor
+
+**AI catalog intelligence · Automated reporting**
+
+[![Harpreet Singh Lab](https://img.shields.io/badge/Harpreet%20Singh%20Lab-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/harryin09-labs) ![Focus](https://img.shields.io/badge/Focus-AI-0969DA?style=flat-square)
+
+</div>
+
+---
 
 Daily GitHub Actions monitor for OpenRouter's public model catalog: https://openrouter.ai/models?q=free
 
