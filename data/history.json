@@ -38,6 +38,18 @@
         "particle-ai/particle-1:free"
       ],
       "changed": []
+    },
+    {
+      "date": "2026-12-03",
+      "count": 14,
+      "added": [
+        "recursive/flint-v1.1:free",
+        "~recursive/flint-latest:free"
+      ],
+      "removed": [
+        "recursive/flint-v1.0:free"
+      ],
+      "changed": []
     }
   ]
 }

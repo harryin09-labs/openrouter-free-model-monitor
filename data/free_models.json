@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:18:40.696131+05:30",
+  "updated_at": "2026-12-03T08:24:35.437812+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -80,11 +80,11 @@
       "url": "https://openrouter.ai/openrouter/free"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "kind": "free_variant",
       "context_length": 262144,
-      "url": "https://openrouter.ai/recursive/flint-v1.0:free"
+      "url": "https://openrouter.ai/recursive/flint-v1.1:free"
     },
     {
       "id": "scaledown/toolcall:free",
@@ -92,6 +92,13 @@
       "kind": "free_variant",
       "context_length": 1000000,
       "url": "https://openrouter.ai/scaledown/toolcall:free"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "kind": "free_variant",
+      "context_length": 262144,
+      "url": "https://openrouter.ai/~recursive/flint-latest:free"
     }
   ]
 }
