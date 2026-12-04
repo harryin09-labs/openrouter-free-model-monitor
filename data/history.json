@@ -50,6 +50,15 @@
         "recursive/flint-v1.0:free"
       ],
       "changed": []
+    },
+    {
+      "date": "2026-12-04",
+      "count": 15,
+      "added": [
+        "particle-ai/particle-1:free"
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }

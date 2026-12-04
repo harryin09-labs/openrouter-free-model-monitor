@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:24:35.437812+05:30",
+  "updated_at": "2026-12-04T10:11:31.385078+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -78,6 +78,13 @@
       "kind": "other_zero_price",
       "context_length": 200000,
       "url": "https://openrouter.ai/openrouter/free"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "kind": "free_variant",
+      "context_length": 1048576,
+      "url": "https://openrouter.ai/particle-ai/particle-1:free"
     },
     {
       "id": "recursive/flint-v1.1:free",
