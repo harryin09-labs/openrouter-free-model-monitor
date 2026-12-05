@@ -59,6 +59,15 @@
       ],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-05",
+      "count": 16,
+      "added": [
+        "stealth/tinsel-alpha"
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }

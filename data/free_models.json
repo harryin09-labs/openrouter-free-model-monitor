@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:11:31.385078+05:30",
+  "updated_at": "2026-12-05T17:56:05.016890+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -99,6 +99,13 @@
       "kind": "free_variant",
       "context_length": 1000000,
       "url": "https://openrouter.ai/scaledown/toolcall:free"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "kind": "other_zero_price",
+      "context_length": 1048576,
+      "url": "https://openrouter.ai/stealth/tinsel-alpha"
     },
     {
       "id": "~recursive/flint-latest:free",
