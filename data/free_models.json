@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-06T17:52:51.976934+05:30",
+  "updated_at": "2026-12-07T19:29:12.422867+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "kind": "free_variant",
-      "context_length": 1024000,
-      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
-    },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
       "name": "Google: Gemma 4 26B A4B  (free)",

@@ -75,6 +75,15 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-07",
+      "count": 15,
+      "added": [],
+      "removed": [
+        "baidu/ernie-5.5-flash-preview:free"
+      ],
+      "changed": []
     }
   ]
 }
