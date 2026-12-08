@@ -84,6 +84,13 @@
         "baidu/ernie-5.5-flash-preview:free"
       ],
       "changed": []
+    },
+    {
+      "date": "2026-12-08",
+      "count": 15,
+      "added": [],
+      "removed": [],
+      "changed": []
     }
   ]
 }
