@@ -91,6 +91,17 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-09",
+      "count": 15,
+      "added": [
+        "meta/muse-ember-1.1:free"
+      ],
+      "removed": [
+        "stealth/tinsel-alpha"
+      ],
+      "changed": []
     }
   ]
 }
