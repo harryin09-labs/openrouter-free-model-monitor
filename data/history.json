@@ -102,6 +102,15 @@
         "stealth/tinsel-alpha"
       ],
       "changed": []
+    },
+    {
+      "date": "2026-12-11",
+      "count": 14,
+      "added": [],
+      "removed": [
+        "particle-ai/particle-1:free"
+      ],
+      "changed": []
     }
   ]
 }
