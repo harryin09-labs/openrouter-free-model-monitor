@@ -132,6 +132,16 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-15",
+      "count": 16,
+      "added": [
+        "z-ai/glm-5.3:free",
+        "~z-ai/glm-latest:free"
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }

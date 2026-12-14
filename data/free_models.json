@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:16:14.290996+05:30",
+  "updated_at": "2026-12-15T01:22:28.603558+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -94,11 +94,25 @@
       "url": "https://openrouter.ai/scaledown/toolcall:free"
     },
     {
+      "id": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "kind": "free_variant",
+      "context_length": 1048576,
+      "url": "https://openrouter.ai/z-ai/glm-5.3:free"
+    },
+    {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",
       "kind": "free_variant",
       "context_length": 262144,
       "url": "https://openrouter.ai/~recursive/flint-latest:free"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "kind": "free_variant",
+      "context_length": 1048576,
+      "url": "https://openrouter.ai/~z-ai/glm-latest:free"
     }
   ]
 }
