@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:22:28.603558+05:30",
+  "updated_at": "2026-12-16T05:08:47.803490+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -15,20 +15,6 @@
       "kind": "free_variant",
       "context_length": 262144,
       "url": "https://openrouter.ai/google/gemma-4-31b-it:free"
-    },
-    {
-      "id": "google/lyria-3-clip-preview",
-      "name": "Google: Lyria 3 Clip Preview",
-      "kind": "other_zero_price",
-      "context_length": 1048576,
-      "url": "https://openrouter.ai/google/lyria-3-clip-preview"
-    },
-    {
-      "id": "google/lyria-3-pro-preview",
-      "name": "Google: Lyria 3 Pro Preview",
-      "kind": "other_zero_price",
-      "context_length": 1048576,
-      "url": "https://openrouter.ai/google/lyria-3-pro-preview"
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -85,6 +71,13 @@
       "kind": "free_variant",
       "context_length": 262144,
       "url": "https://openrouter.ai/recursive/flint-v1.1:free"
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "kind": "free_variant",
+      "context_length": 100000,
+      "url": "https://openrouter.ai/scaledown/toolcall-fast:free"
     },
     {
       "id": "scaledown/toolcall:free",
