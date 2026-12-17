@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:08:47.803490+05:30",
+  "updated_at": "2026-12-17T15:48:29.962489+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -22,13 +22,6 @@
       "kind": "free_variant",
       "context_length": 262144,
       "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "kind": "free_variant",
-      "context_length": 1048576,
-      "url": "https://openrouter.ai/meta/muse-ember-1.1:free"
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",

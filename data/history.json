@@ -154,6 +154,15 @@
         "google/lyria-3-pro-preview"
       ],
       "changed": []
+    },
+    {
+      "date": "2026-12-17",
+      "count": 14,
+      "added": [],
+      "removed": [
+        "meta/muse-ember-1.1:free"
+      ],
+      "changed": []
     }
   ]
 }
