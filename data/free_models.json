@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:26:46.169715+05:30",
+  "updated_at": "2026-12-19T15:01:20.326779+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -57,6 +57,13 @@
       "kind": "other_zero_price",
       "context_length": 200000,
       "url": "https://openrouter.ai/openrouter/free"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "kind": "free_variant",
+      "context_length": 1048576,
+      "url": "https://openrouter.ai/prime-intellect/intellect-4:free"
     },
     {
       "id": "recursive/flint-v1.1:free",

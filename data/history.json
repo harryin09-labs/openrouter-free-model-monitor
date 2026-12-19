@@ -170,6 +170,15 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-19",
+      "count": 15,
+      "added": [
+        "prime-intellect/intellect-4:free"
+      ],
+      "removed": [],
+      "changed": []
     }
   ]
 }
