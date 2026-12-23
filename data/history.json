@@ -200,6 +200,17 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    {
+      "date": "2026-12-23",
+      "count": 15,
+      "added": [
+        "particle-ai/particle-1:free"
+      ],
+      "removed": [
+        "scaledown/toolcall-fast:free"
+      ],
+      "changed": []
     }
   ]
 }

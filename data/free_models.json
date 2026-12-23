@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:08:39.391654+05:30",
+  "updated_at": "2026-12-23T16:09:50.025110+05:30",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -59,6 +59,13 @@
       "url": "https://openrouter.ai/openrouter/free"
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "kind": "free_variant",
+      "context_length": 1048576,
+      "url": "https://openrouter.ai/particle-ai/particle-1:free"
+    },
+    {
       "id": "prime-intellect/intellect-4:free",
       "name": "Prime Intellect: INTELLECT-4 (free)",
       "kind": "free_variant",
@@ -71,13 +78,6 @@
       "kind": "free_variant",
       "context_length": 262144,
       "url": "https://openrouter.ai/recursive/flint-v1.1:free"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "kind": "free_variant",
-      "context_length": 100000,
-      "url": "https://openrouter.ai/scaledown/toolcall-fast:free"
     },
     {
       "id": "scaledown/toolcall:free",
